@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMATION TO ROTATE ELEMENT IN ALL 4 CORNERS</title>
+    <style>
+        #a
+        {
+            width:200px;height:200px;border:1px solid rgb(255, 187, 0);
+            background-color: pink;
+            animation: indi 15s infinite;
+            position: relative;
+        }
+        @keyframes indi {
+            0%{
+                left:0 ;top:0;
+            }
+            25%{
+                left:85%;top:0px;
+                background-color: darkblue;
+            }
+            50%{
+               left:85%;top:400px;
+               background-color: darkcyan; 
+               border: 10px solid greenyellow;
+            }
+            75%{
+                left:0;top:500px;
+                background-color: darkslateblue;
+                border-radius: 20px 30px;
+            }
+            100%{
+                left:0;top:0;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div id="a"></div>
+    
+</body>
+</html>
